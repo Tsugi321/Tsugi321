@@ -21,6 +21,7 @@ My upbringing has led me to develop a passion for technology, and I am now eager
 | Detection validation and event analysis       | <a href="https://github.com/Tsugi321/Active-Directory/blob/0b0864e16aaaf4a385bd41408b13d01a7dd4a5a6/README.md">Active Directory Lab</a>|
 | Endpoint Detection and Response               | <a href="https://github.com/Tsugi321/Active-Directory/blob/0b0864e16aaaf4a385bd41408b13d01a7dd4a5a6/README.md">Active Directory Lab</a>|
 | Scripting and Automation for Threat Detection | <a href="https://github.com/Tsugi321/Active-Directory/blob/0b0864e16aaaf4a385bd41408b13d01a7dd4a5a6/README.md">Active Directory Lab</a>|
+| PC & Laptop building and setup     | |
 | Cloud log monitoring and attack detection     | |
 | AWS IAM and S3 Abuse Detection	            | |
 | Incident Response Planning and Execution      | SOC Automation Lab</a>|
